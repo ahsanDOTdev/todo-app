@@ -2,7 +2,7 @@
 
 For this technical test, I have built a simple, production-style REST API for a Todo App, built with **.NET 9**, **ASP.NET Core**, **MediatR**, **Dapper**, and **MySQL (Docker image)**.  
 
-I have implemented the main operations required for a todo app (Create/Read/Update/Delete), repository pattern, request validation, cancellation tokens, and tests (xUnit + Moq + Postman).
+I have implemented the main operations required for a todo app (Create/Read/Update/Delete), repository pattern, request validation, cancellation tokens, and tests (xUnit + Moq + Postman). I have tried to make the code clear and self documenting, but have added commends where I think context or non standard patterns needed to be addressed.
 
 My process was iterative:
 - Researched the ORM to use and reviewed specification
